@@ -1,0 +1,32 @@
+# Project 6: The Doorbell Loop
+# GitHub Action that triggers on PR events
+
+name: PR Review Loop
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+      
+      - name: Trigger Claude Code Review
+        run: |
+          echo "PR #${{ github.event.pull_request.number }} opened"
+          echo "Triggering automated review..."
+          # In production, this would call Claude API or webhook
+          
+      - name: Post Review Comment
+        uses: actions/github-script@v6
+        with:
+          script: |
+            github.rest.issues.createComment({
+              issue_number: context.issue.number,
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              body: '🤖 Automated review initiated!'
+            })

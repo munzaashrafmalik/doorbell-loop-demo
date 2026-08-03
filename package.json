@@ -1,0 +1,12 @@
+{
+  "name": "doorbell-loop-demo",
+  "version": "1.0.0",
+  "description": "Event-driven loop demonstration for Loop Engineering course",
+  "main": "src/calculator.js",
+  "scripts": {
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": ["loop-engineering", "event-driven", "github-actions"],
+  "author": "PIAIC Student",
+  "license": "MIT"
+}
