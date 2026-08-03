@@ -16,8 +16,10 @@ function multiply(a, b) {
 }
 
 function divide(a, b) {
-  // BUG: No zero division check!
-  // This will cause runtime error if b is 0
+  // FIXED: Added zero division check
+  if (b === 0) {
+    throw new Error('Cannot divide by zero');
+  }
   return a / b;
 }
 
