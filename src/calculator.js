@@ -27,10 +27,18 @@ function power(a, b) {
   return Math.pow(a, b);
 }
 
+function mod(a, b) {
+  if (b === 0) {
+    throw new Error('Cannot modulo by zero');
+  }
+  return a % b;
+}
+
 module.exports = {
   add,
   subtract,
   multiply,
   divide,
-  power
+  power,
+  mod
 };
