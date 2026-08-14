@@ -529,3 +529,6 @@ After this works:
 
 # Demo change for PR demo-pr-20023
 - Doorbell loop test at 2026-08-14_20:01:12
+
+# Demo change for PR demo-pr-8785
+- Doorbell loop test at 2026-08-14_20:04:51
