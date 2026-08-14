@@ -523,3 +523,9 @@ After this works:
 **This completes the 4 heartbeats!** You now know how loops can start: manually, conditionally, on schedule, or on events.
 
 **When your doorbell rings for the first PR, you'll see why event-driven is powerful.** 🔔
+
+# Demo change for PR demo-pr-4358
+- Doorbell loop test at 2026-08-14_19:55:11
+
+# Demo change for PR demo-pr-20023
+- Doorbell loop test at 2026-08-14_20:01:12
